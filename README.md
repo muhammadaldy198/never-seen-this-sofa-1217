@@ -9,3 +9,4 @@ sits in the wreckage of a sofa, cushion in mouth, and denies
 everything: "I have never seen this sofa before in my life."
 Square, bold outlines, legible at thumbnail size, the joke
 lands in one glance: evidence everywhere, denial total.
+The crown makes the denial regal, not guilty.
